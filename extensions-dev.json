@@ -1,0 +1,64 @@
+{
+    "featured": [],
+    "categories": {},
+    "extensions": [
+        {
+            "id": "liverooms",
+            "repo": "https://github.com/lnbits/liverooms",
+            "version": "0.2.0",
+            "archive": "https://github.com/lnbits/liverooms/releases/download/v0.2.0/liverooms-0.2.0.zip",
+            "hash": "e2dd9107d6efd2530eda2fe875411090412cc60994cd237124473da1b9b7b72e",
+            "min_lnbits_version": "1.7.1",
+            "name": "Live Rooms",
+            "short_description": "Host live rooms with Iroh video, speakers, chat and Lightning payments.",
+            "icon": "https://raw.githubusercontent.com/lnbits/liverooms/v0.2.0/static/assets/icon.png",
+            "details_link": "https://raw.githubusercontent.com/lnbits/liverooms/v0.2.0/config.json",
+            "html_url": "https://github.com/lnbits/liverooms/releases/tag/v0.2.0",
+            "extension_type": "wasm"
+        },
+        {
+            "id": "multirelay",
+            "repo": "https://github.com/lnbits/multirelay",
+            "version": "0.3.0",
+            "archive": "https://github.com/lnbits/multirelay/releases/download/v0.3.0/multirelay.zip",
+            "hash": "698e2a8cce872e1aa881dce818ce93d405ef77fbcea00551b044c9ee431baaf8",
+            "min_lnbits_version": "1.7.1",
+            "name": "Multirelay",
+            "short_description": "Connect Nostr clients to a shared pool of relays.",
+            "icon": "https://raw.githubusercontent.com/lnbits/multirelay/v0.3.0/static/assets/icon.png",
+            "details_link": "https://raw.githubusercontent.com/lnbits/multirelay/v0.3.0/config.json",
+            "html_url": "https://github.com/lnbits/multirelay/releases/tag/v0.3.0",
+            "extension_type": "wasm",
+            "admin_only": true
+        },
+        {
+            "id": "nostrtipbot",
+            "repo": "https://github.com/lnbits/nostr-tipbot",
+            "version": "0.5.0",
+            "archive": "https://github.com/lnbits/nostr-tipbot/releases/download/v0.5.0/nostrtipbot.zip",
+            "hash": "f1ef9881934398359e0501e6b0e5f560dd586bc7302043ae2c492738e0ff5584",
+            "min_lnbits_version": "1.7.1",
+            "name": "Nostr Tipbot",
+            "short_description": "Lightning tips, invoices, balances and bitcoin prices in Nostr chats.",
+            "icon": "https://raw.githubusercontent.com/lnbits/nostr-tipbot/v0.5.0/static/assets/icon.png",
+            "details_link": "https://raw.githubusercontent.com/lnbits/nostr-tipbot/v0.5.0/config.json",
+            "html_url": "https://github.com/lnbits/nostr-tipbot/releases/tag/v0.5.0",
+            "extension_type": "wasm",
+            "admin_only": true
+        },
+        {
+            "id": "pos",
+            "repo": "https://github.com/lnbits/pos",
+            "version": "0.3.1",
+            "archive": "https://github.com/lnbits/pos/releases/download/v0.3.1/pos-0.3.1.zip",
+            "hash": "7b28a4cd99a8ea767ced4b65b660970521e3cbc2dd383132655388e5510c94e7",
+            "min_lnbits_version": "1.7.1",
+            "name": "PoS",
+            "short_description": "Your Bitcoin counter. Products, tips, Lightning and on-chain checkout, powered by LNbits.",
+            "icon": "https://raw.githubusercontent.com/lnbits/pos/v0.3.1/static/assets/icon.png",
+            "details_link": "https://raw.githubusercontent.com/lnbits/pos/v0.3.1/config.json",
+            "html_url": "https://github.com/lnbits/pos/releases/tag/v0.3.1",
+            "extension_type": "wasm"
+        }
+    ]
+}
