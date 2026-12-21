@@ -1,0 +1,82 @@
+name: Verify development packages
+
+on:
+  pull_request:
+    paths: [extensions-dev.json, .github/workflows/check-dev.yml]
+  push:
+    branches: [main]
+    paths: [extensions-dev.json, .github/workflows/check-dev.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Validate changed development ZIPs against the registry
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          import json
+          import os
+          import re
+          import subprocess
+          from io import BytesIO
+          from pathlib import Path
+          from zipfile import ZipFile
+
+          from update_version import validate_wasm_archive_layout, validate_wasm_config
+
+          path = "extensions-dev.json"
+          before = json.loads(subprocess.check_output(["git", "show", os.environ["BASE"] + ":" + path]))
+          entries = json.loads(Path(path).read_text())["extensions"]
+          for old in before["extensions"]:
+              if old.get("max_lnbits_version") and old not in entries:
+                  raise ValueError(f"Historical entry changed for {old['id']} {old['version']}")
+          seen = set()
+          for entry in entries:
+              name, version = entry["id"], entry["version"]
+              key = (name, version)
+              if key in seen:
+                  raise ValueError(f"Duplicate development entry {key}")
+              seen.add(key)
+              if entry in before["extensions"]:
+                  continue
+              url = entry["archive"]
+              repo = entry["repo"]
+              if not re.fullmatch(r"https://github\.com/lnbits/[\w.-]+", repo) or not re.fullmatch(r"[0-9][\w.-]+", version):
+                  raise ValueError(f"Unexpected repository or version for {name}")
+              tag = f"v{version}"
+              base = f"{repo}/releases/download/{tag}/"
+              if url != f"{repo}/archive/refs/tags/{tag}.zip" and not re.fullmatch(re.escape(base) + r"[\w.-]+\.zip", url):
+                  raise ValueError(f"Unexpected GitHub archive for {name}")
+              raw = repo.replace("github.com", "raw.githubusercontent.com")
+              if entry.get("details_link") != f"{raw}/{tag}/config.json" or entry.get("html_url") != f"{repo}/releases/tag/{tag}":
+                  raise ValueError(f"Unexpected release metadata for {name}")
+              data = subprocess.check_output([
+                  "curl", "--fail", "--silent", "--show-error", "--location", "--proto", "=https",
+                  "--retry", "3", "--max-time", "90", "--max-filesize", "104857600", url,
+              ])
+              if hashlib.sha256(data).hexdigest() != entry["hash"]:
+                  raise ValueError(f"Checksum mismatch for {name}")
+              with ZipFile(BytesIO(data)) as archive:
+                  root, config_path = validate_wasm_archive_layout(archive)
+                  if archive.getinfo(config_path).file_size > 1_048_576:
+                      raise ValueError(f"Oversized config for {name}")
+                  config = json.loads(archive.read(config_path))
+                  validate_wasm_config(name, f"v{version}", version, archive, root, config)
+                  for field in ("extension_type", "name", "min_lnbits_version", "short_description", "warning"):
+                      if config.get(field) != entry.get(field):
+                          raise ValueError(f"{field} mismatch for {name}")
+                  if bool(config.get("admin_only")) != bool(entry.get("admin_only")):
+                      raise ValueError(f"Admin access mismatch for {name}")
+              print(f"Verified {name} {version} {entry['hash']}")
+          PY
