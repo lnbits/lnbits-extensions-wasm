@@ -344,6 +344,36 @@
             "html_url": "https://github.com/lnbits/livepad/releases/tag/v0.1.0",
             "extension_type": "wasm",
             "warning": "Requires LNbits dev e3a66e8035a8708cae1614312dadfe57cd26d21e. Released 1.7.1 lacks atomic storage transactions. Anyone with a pad link can read and edit it."
+        },
+        {
+            "id": "withdrawlinks",
+            "repo": "https://github.com/lnbits/withdrawlinks",
+            "version": "0.1.0",
+            "archive": "https://github.com/lnbits/withdrawlinks/releases/download/v0.1.0/withdrawlinks-0.1.0.zip",
+            "hash": "9b8fef0effb6bc2a222f0a8280251d911e14f16a85a706f522ec1317264f41fd",
+            "min_lnbits_version": "1.8.0-rc1",
+            "name": "Withdraw Links",
+            "short_description": "Create LNURL withdrawals with usage limits, expiry and unique vouchers.",
+            "icon": "https://raw.githubusercontent.com/lnbits/withdrawlinks/v0.1.0/static/assets/icon.png",
+            "details_link": "https://raw.githubusercontent.com/lnbits/withdrawlinks/v0.1.0/config.json",
+            "html_url": "https://github.com/lnbits/withdrawlinks/releases/tag/v0.1.0",
+            "extension_type": "wasm",
+            "warning": "Requires LNbits dev 8cb59c1d92a57280687e5729b7a15babe443eef2. Released 1.7.1 lacks atomic extension storage."
+        },
+        {
+            "id": "trackshop",
+            "repo": "https://github.com/lnbits/trackshop",
+            "version": "0.1.0",
+            "archive": "https://github.com/lnbits/trackshop/releases/download/v0.1.0/trackshop-0.1.0.zip",
+            "hash": "69d5fe47e77c327288071996de70007989325ca4e649c1290f95a580aa776250",
+            "min_lnbits_version": "1.8.0-rc1",
+            "name": "DJ Track Shop",
+            "short_description": "Accept LNURL tips, sell track downloads and route shares to producers.",
+            "icon": "https://raw.githubusercontent.com/lnbits/trackshop/v0.1.0/static/assets/icon.png",
+            "details_link": "https://raw.githubusercontent.com/lnbits/trackshop/v0.1.0/config.json",
+            "html_url": "https://github.com/lnbits/trackshop/releases/tag/v0.1.0",
+            "extension_type": "wasm",
+            "warning": "Requires LNbits 1.8.0-rc1 or later. Released 1.7.1 lacks atomic extension storage and HTML printing."
         }
     ]
 }
