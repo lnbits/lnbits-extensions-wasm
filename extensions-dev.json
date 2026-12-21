@@ -411,6 +411,22 @@
             "warning": "Requires LNbits dev 65ac92cb83845e841560c122f2f4f53720c8f9ae or later with background self-payment rejection. External mode can send funds outside your account. Do not configure circular forwarding through other services."
         },
         {
+            "id": "marketstalls",
+            "repo": "https://github.com/lnbits/marketstalls",
+            "version": "0.1.0",
+            "archive": "https://github.com/lnbits/marketstalls/releases/download/v0.1.0/marketstalls-0.1.0.zip",
+            "hash": "5812415e1eb95abc61aeb3c15a1e0a786c2ed553b7f9d253999246f2dcc0405a",
+            "min_lnbits_version": "1.8.0-rc1",
+            "name": "Market Stalls",
+            "short_description": "Nostr Webshop/market on LNbits",
+            "icon": "https://raw.githubusercontent.com/lnbits/marketstalls/v0.1.0/static/assets/icon.png",
+            "details_link": "https://raw.githubusercontent.com/lnbits/marketstalls/v0.1.0/config.json",
+            "html_url": "https://github.com/lnbits/marketstalls/releases/tag/v0.1.0",
+            "extension_type": "wasm",
+            "warning": "Development build for isolated FakeWallet testing only.",
+            "admin_only": true
+        },
+        {
             "id": "offlinepay",
             "repo": "https://github.com/lnbits/offlinepay",
             "version": "0.1.0",
@@ -499,6 +515,21 @@
             "warning": "Development build for isolated FakeWallet testing only."
         },
         {
+            "id": "sellsats",
+            "repo": "https://github.com/lnbits/sellsats",
+            "version": "0.1.0",
+            "archive": "https://github.com/lnbits/sellsats/releases/download/v0.1.0/sellsats-0.1.0.zip",
+            "hash": "859f65136532a2f2239e4257c359fe16bb6dd42564af9c7e5e51b02b89486a11",
+            "min_lnbits_version": "1.8.0-rc1",
+            "name": "Sell Sats",
+            "short_description": "Sell coins for fiat",
+            "icon": "https://raw.githubusercontent.com/lnbits/sellsats/v0.1.0/static/assets/icon.png",
+            "details_link": "https://raw.githubusercontent.com/lnbits/sellsats/v0.1.0/config.json",
+            "html_url": "https://github.com/lnbits/sellsats/releases/tag/v0.1.0",
+            "extension_type": "wasm",
+            "warning": "Development build for isolated FakeWallet testing only."
+        },
+        {
             "id": "streamnotify",
             "repo": "https://github.com/lnbits/streamnotify",
             "version": "0.1.0",
@@ -539,6 +570,21 @@
             "icon": "https://raw.githubusercontent.com/lnbits/switchboard/v0.1.0/static/assets/icon.png",
             "details_link": "https://raw.githubusercontent.com/lnbits/switchboard/v0.1.0/config.json",
             "html_url": "https://github.com/lnbits/switchboard/releases/tag/v0.1.0",
+            "extension_type": "wasm",
+            "warning": "Development build for isolated FakeWallet testing only."
+        },
+        {
+            "id": "tapcards",
+            "repo": "https://github.com/lnbits/tapcards",
+            "version": "0.1.0",
+            "archive": "https://github.com/lnbits/tapcards/releases/download/v0.1.0/tapcards-0.1.0.zip",
+            "hash": "0e80dd267e1bac193d2593299d4fdf29c135b2dc3726346c2d61751cac942416",
+            "min_lnbits_version": "1.8.0-rc1",
+            "name": "Tap Cards",
+            "short_description": "Self custody Bolt Cards with one time LNURLw",
+            "icon": "https://raw.githubusercontent.com/lnbits/tapcards/v0.1.0/static/assets/icon.png",
+            "details_link": "https://raw.githubusercontent.com/lnbits/tapcards/v0.1.0/config.json",
+            "html_url": "https://github.com/lnbits/tapcards/releases/tag/v0.1.0",
             "extension_type": "wasm",
             "warning": "Development build for isolated FakeWallet testing only."
         },
