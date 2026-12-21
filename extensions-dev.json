@@ -442,6 +442,21 @@
             "warning": "Development build for isolated FakeWallet testing only."
         },
         {
+            "id": "orderdesk",
+            "repo": "https://github.com/lnbits/orderdesk",
+            "version": "0.1.0",
+            "archive": "https://github.com/lnbits/orderdesk/releases/download/v0.1.0/orderdesk-0.1.0.zip",
+            "hash": "364edcbc56c05da85ef5dec79da0661479a3bf51bdc7965c3d3dfb5aeb6976e0",
+            "min_lnbits_version": "1.8.0-rc1",
+            "name": "Orderdesk",
+            "short_description": "Track shop orders, verify receipts, manage shipping and print labels.",
+            "icon": "https://raw.githubusercontent.com/lnbits/orderdesk/v0.1.0/static/assets/icon.png",
+            "details_link": "https://raw.githubusercontent.com/lnbits/orderdesk/v0.1.0/config.json",
+            "html_url": "https://github.com/lnbits/orderdesk/releases/tag/v0.1.0",
+            "extension_type": "wasm",
+            "warning": "Development prerelease. Requires LNbits dev 1e19454393f2f3b8479ec2decd1e1ff636c20ea8 or a compatible build. Automatic Python TPoS and Webshop integration and Python TPoS on-chain verification are unavailable. Direct messages require configured providers."
+        },
+        {
             "id": "paysplit",
             "repo": "https://github.com/lnbits/paysplit",
             "version": "0.3.0",
