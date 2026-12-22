@@ -636,15 +636,15 @@
         {
             "id": "tips",
             "repo": "https://github.com/lnbits/tips",
-            "version": "0.2.0",
-            "archive": "https://github.com/lnbits/tips/archive/refs/tags/v0.2.0.zip",
-            "hash": "64039703692a1d9bdb5f1bebf1fb05dbd78897e83b12dacbbcf91b2e4528b486",
-            "min_lnbits_version": "1.5.5",
+            "version": "0.3.0",
+            "archive": "https://github.com/lnbits/tips/archive/refs/tags/v0.3.0.zip",
+            "hash": "6e6814b4ae1cd437a6a74e8f663a8a035a2edcaa2a51a414fc7bf92a10377820",
+            "min_lnbits_version": "1.8.0-rc1",
             "name": "Tips",
-            "short_description": "Receive Lightning tips with short messages.",
-            "icon": "https://raw.githubusercontent.com/lnbits/tips/v0.2.0/static/assets/icon.png",
-            "details_link": "https://raw.githubusercontent.com/lnbits/tips/v0.2.0/config.json",
-            "html_url": "https://github.com/lnbits/tips/releases/tag/v0.2.0",
+            "short_description": "Receive Lightning and on-chain tips with short messages.",
+            "icon": "https://raw.githubusercontent.com/lnbits/tips/v0.3.0/static/assets/icon.png",
+            "details_link": "https://raw.githubusercontent.com/lnbits/tips/v0.3.0/config.json",
+            "html_url": "https://github.com/lnbits/tips/releases/tag/v0.3.0",
             "extension_type": "wasm"
         },
         {
