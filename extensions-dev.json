@@ -660,6 +660,20 @@
             "details_link": "https://raw.githubusercontent.com/lnbits/wallet_sweep/v0.2.0-rc1/config.json",
             "html_url": "https://github.com/lnbits/wallet_sweep/releases/tag/v0.2.0-rc1",
             "extension_type": "wasm"
+        },
+        {
+            "id": "gertybox",
+            "repo": "https://github.com/lnbits/gertybox",
+            "version": "0.1.0",
+            "archive": "https://github.com/lnbits/gertybox/releases/download/v0.1.0/gertybox.zip",
+            "hash": "1538f29e43dbe869cdad2391a84cb5434eeecec1265ebadd8fb0ed75e9ef0b11",
+            "min_lnbits_version": "1.8.0-rc1",
+            "name": "Gertybox",
+            "short_description": "Rotate Bitcoin prices, Satoshi quotes and wallet charts on Gerty displays.",
+            "icon": "https://raw.githubusercontent.com/lnbits/gertybox/v0.1.0/static/gerty.png",
+            "details_link": "https://raw.githubusercontent.com/lnbits/gertybox/v0.1.0/config.json",
+            "html_url": "https://github.com/lnbits/gertybox/releases/tag/v0.1.0",
+            "extension_type": "wasm"
         }
     ]
 }
