@@ -29,6 +29,22 @@
             "details_link": "https://raw.githubusercontent.com/lnbits/multirelay/v0.3.0/config.json",
             "html_url": "https://github.com/lnbits/multirelay/releases/tag/v0.3.0",
             "extension_type": "wasm",
+            "admin_only": true,
+            "max_lnbits_version": "1.8.0-rc1"
+        },
+        {
+            "id": "multirelay",
+            "repo": "https://github.com/lnbits/multirelay",
+            "version": "0.3.1",
+            "archive": "https://github.com/lnbits/multirelay/releases/download/v0.3.1/multirelay.zip",
+            "hash": "9c23310ea8eb8e8da753370ddd37e65c28995a737ff8a1eac2419de107b01c3f",
+            "min_lnbits_version": "1.8.0-rc1",
+            "name": "Multirelay",
+            "short_description": "Connect Nostr clients to a shared pool of relays.",
+            "icon": "https://raw.githubusercontent.com/lnbits/multirelay/v0.3.1/static/assets/icon.png",
+            "details_link": "https://raw.githubusercontent.com/lnbits/multirelay/v0.3.1/config.json",
+            "html_url": "https://github.com/lnbits/multirelay/releases/tag/v0.3.1",
+            "extension_type": "wasm",
             "admin_only": true
         },
         {
